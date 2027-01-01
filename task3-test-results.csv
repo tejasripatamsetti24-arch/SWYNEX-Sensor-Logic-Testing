@@ -1,0 +1,4 @@
+Test Case,Expected Result,Observed Result,Status
+Missing Sensor Sample,Missing value detected,Missing value detected,PASS
+Out of Range Value,OUT OF RANGE,OUT OF RANGE,PASS
+Normal Sensor Value,NORMAL,NORMAL,PASS
